@@ -1,4 +1,4 @@
-#  who da f r ya:
+#  whoami:
 tryna learn program developing, vst plugin developing, web developing, game developing, music producing, android app developing at the same time. 
 loves boom-bap
 loves hardwares
